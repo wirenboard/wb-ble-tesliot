@@ -1,3 +1,9 @@
+wb-ble-tesliot (1.1.6) stable; urgency=medium
+
+  * Fill debian/copyright in the DEP-5 format: MIT, Wiren Board, 2022
+
+ -- Ekaterina Volkova <ekaterina.volkova@wirenboard.com>  Thu, 12 Nov 2026 15:46:43 +0300
+
 wb-ble-tesliot (1.1.5) stable; urgency=medium
 
   * Fix wb-rules type-checker (checkJs) findings
